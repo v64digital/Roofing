@@ -1,0 +1,87 @@
+OCEANIC ROOFING — IMAGE MANIFEST
+================================
+Policy: Owner supplies final images. Placeholders only. No stock/competitor/generated/hotlinked images.
+
+ID: hero-main
+Page/component: Home hero
+Subject: Coastal home roof exterior view
+Target filename: hero-main.webp
+Aspect ratio: 4/3
+Recommended dimensions: 1200x900
+Alt text: (owner to provide accurate description of final photo)
+Owner supplied?: No
+Publicly approved?: No
+Notes: Primary hero visual
+
+ID: approach
+Page/component: Home approach section
+Subject: Craftsmanship detail
+Target filename: approach.webp
+Aspect ratio: 4/3
+Recommended dimensions: 1000x750
+Alt text: TBD
+Owner supplied?: No
+Publicly approved?: No
+
+ID: storm
+Page/component: Home storm panel
+Subject: Weathered roof detail
+Target filename: storm-panel.webp
+Aspect ratio: 4/3
+Recommended dimensions: 1000x750
+Alt text: TBD
+Owner supplied?: No
+Publicly approved?: No
+
+ID: about-team
+Page/component: About page
+Subject: Team / workshop
+Target filename: about.webp
+Aspect ratio: 4/3
+Recommended dimensions: 1000x750
+Alt text: TBD
+Owner supplied?: No
+Publicly approved?: No
+
+ID: service-roof-replacement
+Page/component: Roof Replacement detail
+Subject: Replacement project context
+Target filename: service-replacement.webp
+Aspect ratio: 4/3
+Recommended dimensions: 1000x750
+Alt text: TBD
+Owner supplied?: No
+Publicly approved?: No
+
+ID: service-roof-repair
+Page/component: Roof Repair detail
+Subject: Repair context
+Target filename: service-repair.webp
+Aspect ratio: 4/3
+Recommended dimensions: 1000x750
+Alt text: TBD
+Owner supplied?: No
+Publicly approved?: No
+
+ID: service-roof-inspection
+Page/component: Roof Inspection detail
+Subject: Inspection context
+Target filename: service-inspection.webp
+Aspect ratio: 4/3
+Recommended dimensions: 1000x750
+Alt text: TBD
+Owner supplied?: No
+Publicly approved?: No
+
+ID: storm-leak
+Page/component: Storm Damage page
+Subject: Interior stain / exterior damage illustration context
+Target filename: storm-leak.webp
+Aspect ratio: 4/3
+Recommended dimensions: 1000x750
+Alt text: TBD
+Owner supplied?: No
+Publicly approved?: No
+
+Additional service detail placeholders follow the same pattern (residential, commercial, gutters).
+Project gallery placeholders created dynamically when projects are added to config.

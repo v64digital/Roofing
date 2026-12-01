@@ -1,0 +1,305 @@
+OCEANIC ROOFING — WEBSITE BUILD TRACKER Version 1.0 | Project root: C: |
+Work folder: C:
+Master prompt: build.txt
+
+HOW TO USE - Save this as C:.txt. - Mark [x] only after implementation
+and verification. - Use [~] for in progress, [!] for blocked/owner
+input, [-] for not applicable. - Keep this project separate from all
+other website projects. - Never mark unverified content ready for public
+launch.
+
+STATUS KEY: [ ] Not started | [~] In progress | [x] Complete | [!] Owner
+input/blocker | [-] N/A
+
+======================================================================
+PHASE 0 — PROJECT SAFETY
+====================================================================== [
+] Confirm root C:
+[ ] Confirm permanent work folder C:
+[ ] Confirm this is Oceanic Roofing only [ ] Read complete build.txt [ ]
+Inspect existing Vite + React + TypeScript starter [ ] Inspect
+package.json and current scripts [ ] Identify installed router and icon
+packages [ ] Record initial source tree [ ] No npm install/npm ci/yarn
+install/pnpm install [ ] node_modules untouched [ ] No backend/database
+requested or created [ ] Confirm user-provided image workflow [ ] Create
+decision log
+
+======================================================================
+PHASE 1 — BUSINESS CONFIGURATION
+====================================================================== [
+] Central site configuration created [ ] Exact brand name: Oceanic
+Roofing [ ] US English set [ ] Phone blank until owner confirms [ ]
+WhatsApp blank until owner confirms [ ] No contact number borrowed from
+another project [x] Email set to info@v64digital.com [ ] Address blank until
+verified [ ] City/state blank until verified [ ] Service areas empty
+until verified [ ] Hours blank until verified [ ] License/registration
+facts blank until verified [ ] Insurance facts blank until verified [ ]
+Certifications/partnerships blank until verified [ ] Warranty terms
+blank until confirmed [ ] Financing details blank until confirmed [ ]
+Reviews/testimonials empty until real approvals supplied [ ] Project
+gallery empty until real records supplied [ ] Proposed services
+unpublished pending owner confirmation [ ] Owner input checklist created
+
+======================================================================
+PHASE 2 — DESIGN SYSTEM / BRAND
+====================================================================== [
+] Ocean-midnight base [ ] Deep navy surfaces [ ] Light blue accent [ ]
+Red token [ ] Orange token [ ] Yellow token [ ] Green token [ ] Blue
+token [ ] Indigo token [ ] Violet token [ ] Glass surface/border tokens
+[ ] Blur, shadow, radius, spacing, type, z-index scales [ ] Subtle glass
+utility [ ] Standard glass utility [ ] Elevated glass utility [ ] Modal
+glass utility [ ] Rainbow spectrum edge utility [ ] Iridescent gradient
+utility [ ] Focus-visible styles [ ] backdrop-filter fallback [ ]
+prefers-reduced-motion support [ ] Contrast checked across all colours [
+] Original Oceanic Roofing wordmark/roofline-wave [ ] Desktop/mobile
+logo checked [ ] Rainbow treatment premium, not childish [ ] Glass
+surfaces readable and consistent
+
+======================================================================
+PHASE 3 — ICONS / SVG
+======================================================================
+Primary: https://lucide.dev/icons/ Alternatives: https://iconify.design/
+https://tabler.io/icons https://heroicons.com/ https://www.svgrepo.com/
+https://phosphoricons.com/ https://icons.getbootstrap.com/
+https://fonts.google.com/icons
+
+[ ] Inspect already-installed icon package [ ] Prefer Lucide if already
+installed [ ] Otherwise use original local inline SVG [ ] No package
+install [ ] Record source/license for manual SVG assets [ ] Icons local,
+not hotlinked [ ] Consistent stroke/size [ ] Home, services, projects,
+estimate, contact icons [ ] Roof/building, repair, inspection, storm,
+process icons [ ] Map, resources, FAQ icons [ ] Phone/WhatsApp/email
+conditional icons [ ] Menu/close/arrow/external-link icons [ ]
+Decorative icons aria-hidden [ ] Icon-only controls accessible
+
+FIVE FOOTER SHORTCUTS — EXACTLY FIVE [ ] 1 Home → / [ ] 2 Services →
+/roofing-services [ ] 3 Projects → /projects [ ] 4 Estimate →
+/request-estimate [ ] 5 Contact → /contact [ ] Visible text label for
+each [ ] Each a real working link [ ] Keyboard focus visible [ ] Minimum
+practical 44x44 px touch target [ ] Mobile layout no overflow or
+safe-area overlap [ ] Subtle rainbow-glass hover/focus state
+
+======================================================================
+PHASE 4 — GLOBAL LAYOUT / NAVIGATION
+====================================================================== [
+] Global page shell [ ] Skip-to-content [ ] Desktop header [ ] Desktop
+navigation [ ] Services mega-menu [ ] Sticky header state [ ] Estimate
+CTA [ ] Phone only when configured [ ] WhatsApp only when configured [ ]
+Mobile menu trigger with aria-expanded/controls [ ] Mobile drawer [ ]
+Escape close [ ] Close on route selection [ ] Focus management [ ] Body
+scroll restored after drawer close [ ] Footer navigation columns [ ]
+Five icon-led footer shortcuts [ ] Conditional contact footer [ ] Legal
+footer links [ ] Dynamic copyright year [ ] All nav destinations
+verified
+
+======================================================================
+PHASE 5 — ROUTES
+====================================================================== [
+] / Home [ ] /about [ ] /roofing-services [ ] /roof-replacement [ ]
+/roof-repair [ ] /roof-inspection [ ] /storm-damage [ ] /roof-types [ ]
+/residential-roofing [ ] /commercial-roofing [ ] /gutters (owner
+approval) [ ] /projects [ ] /projects/:slug [ ] /our-process [ ]
+/service-areas [ ] /service-areas/:slug [ ] /roofing-resources [ ]
+/roofing-resources/:slug [ ] /faqs [ ] /contact [ ] /request-estimate [
+] /privacy [ ] /terms [ ] /accessibility [ ] Custom 404 [ ] Optional
+future routes unpublished until approved [ ] Every page one H1 [ ]
+Unique title/meta description [ ] Breadcrumbs where useful [ ] Working
+CTA and internal links [ ] Responsive page layout [ ] Unverified content
+hidden or honestly marked internally
+
+======================================================================
+PHASE 6 — HOMEPAGE
+====================================================================== [
+] Truthful optional announcement strip [ ] Glass header [ ]
+Rainbow-glass hero with user image placeholder [ ] Estimate CTA [ ]
+Services CTA [ ] Urgent concern pathway without response promise [ ]
+Trust principles (no invented metrics) [ ] Confirmed services grid [ ]
+Company approach section [ ] Real projects only / honest empty state [ ]
+Proposed process preview (owner confirmation) [ ] Materials education [
+] Storm/leak safety panel [ ] Verified service-area preview only [ ]
+Real authorized testimonials only [ ] FAQ preview [ ] Final CTA [ ]
+Footer with five icons [ ] Conditional WhatsApp placement
+
+======================================================================
+PHASE 7 — SERVICES
+======================================================================
+Proposed, pending owner approval: [ ] Roof replacement [ ] Roof repair [
+] Roof inspection [ ] Storm damage [ ] Residential roofing [ ]
+Commercial roofing [ ] Asphalt shingles [ ] Metal roofing [ ] Tile
+roofing [ ] Flat/low-slope roofing [ ] Ventilation [ ] Flashing/leak
+diagnosis [ ] Maintenance [ ] Gutters [ ] Owner confirms actual services
+[ ] Only confirmed services published [ ] Reusable detail template [ ]
+Service image placeholders [ ] Process/FAQ/related links [ ] No
+unsupported lifespan/savings/resistance claims [ ] Technical claims
+checked against authoritative sources
+
+======================================================================
+PHASE 8 — PROJECTS / IMAGES
+====================================================================== [
+] Image placeholder component [ ] Image manifest [ ] Placeholder IDs and
+filenames [ ] Aspect ratios and target dimensions [ ] Page placements
+and alt text [ ] No stock/competitor/generated/hotlinked images [ ]
+Project gallery grid [ ] Filters only with real metadata [ ] Project
+detail template [ ] Accessible lightbox if feasible [ ] Escape/focus
+management [ ] Real images have useful alt text [ ] Honest empty state [
+] All public images owner-approved
+
+IMAGE MANIFEST FIELDS ID: Page/component: Subject: Target filename:
+Aspect ratio: Recommended dimensions: Alt text: Owner supplied?:
+Publicly approved?: Notes:
+
+======================================================================
+PHASE 9 — SERVICE AREAS
+====================================================================== [
+] Central service-area config [ ] No inference from user’s location [ ]
+Owner confirms state/region [ ] Owner confirms cities/counties/ZIPs [ ]
+Overview template [ ] Detail template [ ] Unconfigured locations hidden
+[ ] No guessed map pins [ ] No thin duplicate SEO pages [ ] Each
+published page has unique verified content
+
+======================================================================
+PHASE 10 — WHATSAPP / CONTACT
+====================================================================== [
+] Contact-link helper [ ] WhatsApp number remains blank until supplied [
+] No reuse of other project’s number [ ] wa.me built only from verified
+international digits [ ] WhatsApp hidden when unconfigured [ ]
+Accessible WhatsApp label [ ] No claim message was sent [ ] Floating
+WhatsApp only when configured [ ] Floating button does not obscure
+content/mobile safe area [ ] Phone blank until verified [ ] tel: link
+conditional [x] Email set to info@v64digital.com [x] mailto: uses info@v64digital.com [ ]
+Address blank until verified [ ] No fake map/address [ ] Contact page
+complete
+
+======================================================================
+PHASE 11 — ESTIMATE FORM
+====================================================================== [
+] Name field [ ] Phone field and configurable requiredness [ ] Email
+field and configurable requiredness [ ] ZIP / city / state fields [ ]
+Confirmed service selector [ ] Project type selector [ ] Project
+description [ ] Configured contact preference only [ ] Optional
+preferred time (not booking confirmation) [ ] Optional local attachment
+only if supported [ ] Client-side validation [ ] Persistent labels [ ]
+Accessible inline errors [ ] aria-invalid / aria-describedby [ ] Privacy
+link [ ] Honest no-backend state [ ] No fake “sent” confirmation [ ] No
+browser storage of personal data [ ] No third-party transmission [ ]
+Copy summary only if useful and user-triggered [ ] Keyboard and
+screen-reader flow checked
+
+======================================================================
+PHASE 12 — FAQ / RESOURCES
+====================================================================== [
+] FAQ data structure [ ] Accessible accordion [ ] Keyboard behavior [ ]
+Reduced motion [ ] Repair vs replacement FAQ [ ] Leak FAQ [ ] Inspection
+FAQ [ ] Estimate preparation FAQ [ ] Materials FAQ [ ] Timeline FAQ [ ]
+Insurance FAQ without coverage promises [ ] Permits/code FAQ with local
+variation [ ] Warranty FAQ without invented terms [ ] Resource index [ ]
+Category filters [ ] Search [ ] Article detail template [ ] Related
+articles [ ] Share/copy-link action [ ] Technical/legal sources
+referenced [ ] No fake authors, credentials, dates
+
+======================================================================
+PHASE 13 — MOTION / INTERACTIONS
+====================================================================== [
+] Subtle hero motion [ ] Scroll reveal with fallback [ ] Card hover [ ]
+Mega-menu transitions [ ] Mobile drawer transitions [ ] FAQ transitions
+[ ] Carousel only if needed [ ] Button states [ ] Modal/lightbox Escape
+[ ] Focus restored after modal [ ] Every visible button works [ ] Every
+link valid [ ] No href=“#” [ ] No fake controls [ ] Reduced motion
+tested [ ] No scroll hijacking/excessive parallax [ ] Essential content
+never depends on animation
+
+======================================================================
+PHASE 14 — RESPONSIVE / ACCESSIBILITY QA
+====================================================================== [
+] 320 px [ ] 360 px [ ] 375 px [ ] 390 px [ ] 430 px [ ] 768 px [ ] 1024
+px [ ] 1280 px [ ] 1440 px [ ] 1600 px [ ] 1920 px [ ] No horizontal
+overflow [ ] Header/nav fit all widths [ ] Five footer icons
+readable/tappable [ ] Forms fit viewport [ ] Images reserve aspect ratio
+[ ] Floating controls respect safe area [ ] Semantic landmarks [ ] Skip
+link [ ] One H1 and logical headings [ ] Keyboard navigation [ ] Visible
+focus [ ] Contrast checked [ ] Form errors accessible [ ] Meaningful
+links [ ] Alt text [ ] Dialog focus management [ ] Escape handling [ ]
+No colour-only meaning [ ] Reduced motion [ ] 44x44 targets where
+practical [ ] 200% zoom
+
+======================================================================
+PHASE 15 — SEO / PRIVACY / LEGAL
+====================================================================== [
+] Unique title each route [ ] Unique meta description each route [ ]
+Canonical only after domain supplied [ ] Open Graph/social metadata [ ]
+Heading hierarchy [ ] Alt text [ ] Internal links [ ] Breadcrumbs [ ]
+robots.txt [ ] Sitemap strategy without new dependencies [ ] Structured
+data only for verified facts [ ] No fake rating/review schema [ ] No
+fake address/hours/phone schema [ ] Privacy draft flagged for legal
+review [ ] Terms draft flagged for legal review [ ] Accessibility
+statement has no false certification [ ] No unapproved analytics [ ] No
+secrets in source [ ] No copied legal text
+
+======================================================================
+PHASE 16 — FINAL TESTING
+====================================================================== [
+] Start dev server using existing script [ ] Homepage verified [ ] All
+routes verified [ ] Direct route refresh verified [ ] Desktop navigation
+verified [ ] Mobile navigation verified [ ] Five footer links verified [
+] WhatsApp hidden when unconfigured [ ] WhatsApp URL verified with
+owner-supplied number when available [ ] Phone/email hidden when
+unconfigured [ ] Estimate form validation verified [ ] No fake
+submission message [ ] FAQ/filter/search verified [ ] Project empty
+state verified [ ] Service area empty state verified [ ] Responsive
+widths verified [ ] Reduced motion verified [ ] Keyboard-only flow
+verified [ ] Console clean [ ] Existing build script passes [ ] No
+dependencies installed to fix issues [ ] Unresolved issues recorded
+
+======================================================================
+PHASE 17 — OWNER REVIEW / HANDOVER
+====================================================================== [
+] Owner confirms business/legal name [ ] Owner approves logo/wordmark [
+] Owner supplies phone [ ] Owner supplies WhatsApp and confirms whether
+same as phone [x] Owner supplied email: info@v64digital.com [ ] Owner supplies public address
+(if any) [ ] Owner confirms state and service areas [ ] Owner confirms
+service list/materials [ ] Owner supplies verifiable
+licensing/registration [ ] Owner supplies approved insurance statements
+[ ] Owner supplies warranty terms [ ] Owner supplies financing details
+(if any) [ ] Owner supplies project photos/details [ ] Owner supplies
+authorized reviews [ ] Owner approves public copy [ ] Privacy/terms
+reviewed [ ] Image placeholders replaced [ ] Image manifest updated [ ]
+Responsive QA rerun [ ] Accessibility QA rerun [ ] Routes/forms QA rerun
+[ ] Handover summary prepared [ ] Known limitations listed [ ] No
+backend added [ ] No package installation performed [ ] node_modules
+unchanged
+
+======================================================================
+OWNER DECISION LOG
+======================================================================
+Date: Question: Owner decision: Implementation impact:
+
+Date: Question: Owner decision: Implementation impact:
+
+Date: Question: Owner decision: Implementation impact:
+
+======================================================================
+ISSUE LOG
+======================================================================
+Issue ID: Date: Severity: Page/component: Description: Steps to
+reproduce: Expected: Actual: Resolution: Status:
+
+======================================================================
+CHANGE LOG
+======================================================================
+v1.0 — Initial Oceanic Roofing tracker. Records seven-colour rainbow
+glass direction, Mr. Roof architecture inspiration, Lovable Revio
+visual/CSS inspiration, configurable WhatsApp with number intentionally
+blank, exactly five footer navigation shortcuts, US roofing context, and
+frontend-only constraints.
+
+======================================================================
+FINAL STATUS
+====================================================================== [
+] Planning reviewed [ ] Owner facts confirmed [ ] Design system complete
+[ ] Routes complete [ ] Forms/interactions complete [ ] Responsive QA
+complete [ ] Accessibility QA complete [ ] SEO/content review complete [
+] Owner approval complete [ ] Ready for deployment review
+
+Notes:
+______________________________________________________________________
+______________________________________________________________________

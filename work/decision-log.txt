@@ -1,0 +1,10 @@
+OCEANIC ROOFING — DECISION LOG
+==============================
+- Router: custom History API router (no react-router installed in starter)
+- Icons: local inline SVG (Lucide-inspired paths) — no lucide-react package
+- Contact/WhatsApp: blank in site.ts until owner supplies
+- Services: template pages exist; published status gated by config
+- Projects & service areas: empty arrays; honest empty states
+- Estimate form: client-side validation + local summary only; no fake "sent"
+- Design: ocean midnight + seven rainbow colours + glass utilities
+- No npm install performed

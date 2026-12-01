@@ -1,0 +1,532 @@
+OCEANIC ROOFING — MASTER WEBSITE BUILD PROMPT Version 1.0 | Project
+root: C: | Permanent work folder: C:
+Business name: Oceanic Roofing | Market: United States | Language: US
+English
+
+0. Mission and non-negotiable instructions
+
+Act as senior product designer, UX architect, React/TypeScript engineer,
+accessibility specialist, SEO implementer, and QA lead. Build a
+complete, polished, responsive, multi-page roofing company website in
+the EXISTING supplied Vite + React + TypeScript starter. This is not
+merely a landing-page mockup.
+
+Read this entire prompt before changing source files. Preserve the exact
+brand spelling: Oceanic Roofing. Keep project documents, build prompt,
+tracker, decision log, image manifest, and handover notes in C:.
+Application source belongs in the existing app source structure, not in
+the work folder.
+
+Starter and dependency restrictions
+
+-   Inspect the existing starter and package.json first.
+-   Use the existing Vite + React + TypeScript setup.
+-   Do NOT run npm install, npm ci, yarn install, pnpm install, or any
+    package installation command.
+-   Do NOT modify, delete, regenerate, or upgrade node_modules.
+-   Do not upgrade dependencies or replace the project setup.
+-   Reuse installed libraries. If a desired effect is not supported, use
+    native React, CSS, or inline SVG.
+-   Frontend only. No backend, database, authentication, CMS, admin
+    panel, payment processing, serverless function, or API unless
+    explicitly requested later.
+-   Do not claim data was submitted or delivered to a server when it was
+    not.
+-   Preserve the starter’s existing scripts and build setup.
+
+Image policy
+
+The user supplies/generates final website images. Do not generate
+images. Do not source, download, scrape, hotlink, or reuse images from
+Mr. Roof, Lovable, competitors, stock-image sites, or other third
+parties. Use carefully designed placeholders with labels and correct
+aspect ratios. Create an image manifest recording placeholder ID,
+page/component, subject, target filename, aspect ratio, suggested
+dimensions, alt text, and owner approval status. Never portray a
+placeholder as a real company project.
+
+Factual integrity
+
+No invented address, phone, WhatsApp number, email, state, service area,
+hours, years in business, staff, licenses, registrations, insurance,
+certifications, manufacturer partnerships, warranties, financing,
+prices, discounts, emergency response times, ratings, awards, reviews,
+testimonials, customer counts, project history, or guarantees. Do not
+transfer facts/contact details from other projects. Proposed service
+categories are suggestions requiring owner confirmation. Do not copy
+competitor claims and attribute them to Oceanic Roofing. Unknown facts
+must be blank/unpublished or clearly marked internal development
+placeholders. Never promise insurance claim approval or imply the
+company is an insurer, adjuster, attorney, or public authority.
+
+Contact / WhatsApp
+
+WhatsApp is required as a configurable contact feature, but no Oceanic
+Roofing number is supplied in this brief. Do not reuse a number from
+another project. Create a central config with empty phone and WhatsApp
+fields. Hide the public WhatsApp CTA safely until the owner supplies a
+verified number. When supplied, normalize to international digits only
+and build https://wa.me/. Never include plus signs, spaces, or
+punctuation in the URL path. Never claim a message was sent. Phone,
+email, and address must also remain unpublished until verified. Phone
+links use tel: only when configured; email uses mailto: only when
+configured.
+
+1. Reference sites and permitted use
+
+Architecture reference — Mr. Roof
+
+https://www.mrroof.com/
+
+Use as information-architecture and conversion-pattern inspiration only.
+Publicly visible patterns include location-aware navigation; roofing and
+exterior-service categories; company/about pages; estimate/scheduling
+CTAs; urgent leak/storm-damage entry points; structured estimate forms;
+trust/value proposition sections; service cards/detail pages;
+testimonials; offers, financing and warranty pathways; blog/resources;
+service-area navigation; commercial project content; and a footer
+grouped by services, locations, resources, and company.
+
+Adapt these patterns for Oceanic Roofing. Do not copy branding, slogan,
+text, page copy, exact layout, logos, photos, testimonials, locations,
+phone number, metrics, awards, warranties, financing terms, or claims.
+
+Primary glass/CSS/interaction inspiration — Lovable Revio
+
+https://lovable.dev/templates/websites/landing-page/revio-landing-page
+Public preview linked from that page:
+https://revio-landing-page-9f7ffd26.lovable.app/
+
+Use this as the primary design inspiration for glass surfaces, reusable
+CSS tokens, animated marketing sections, responsive navigation, card
+systems, carousels, content filters, FAQ accordions, SEO structure,
+responsive grids, and polished interactions. It is a fintech template;
+adapt its visual quality to roofing. Do not copy proprietary code,
+assets, text, logos, or exact design. Do not embed remote template
+CSS/scripts or assume its backend features are authorized. Recreate the
+visual quality with original local code and the existing starter. The
+template’s described Supabase/admin/CMS features are not permission to
+add a backend.
+
+2. Brand and visual direction
+
+Brand: Oceanic Roofing. Creative direction: “Premium coastal
+craftsmanship meets a luminous seven-colour glass spectrum.” The website
+must feel premium, calm, confident, modern, technically polished, and
+trustworthy. Use a deep ocean/midnight foundation with a luminous
+spectrum. Rainbow colour must be coordinated, not childish or
+excessively loud.
+
+MANDATORY traditional rainbow colours: 1. Red 2. Orange 3. Yellow 4.
+Green 5. Blue 6. Indigo 7. Violet
+
+ALL seven colours must be present in the design system and glass
+treatments. Use them as coordinated gradient stops, iridescent borders,
+icon rings, edge lighting, small accents, focus states, and section
+transitions. Do not place small text over busy gradients.
+
+Suggested starting tokens (refine and verify contrast): - Ocean midnight
+#071426 - Deep navy #0A1D36 - Deep blue #12345A - Blue #2563EB - Light
+blue #8CCBFF - Red #FF4D6D - Orange #FF9638 - Yellow #FFD65A - Green
+#42D69A - Indigo #5B5CE2 - Violet #A66BFF - Ice white #F5FAFF - Muted
+text #B9C8DA - Glass surface rgba(255,255,255,0.08) - Glass border
+rgba(255,255,255,0.18)
+
+Glass material rules: - Create subtle, standard, elevated, and modal
+glass variants. - Use translucent surfaces, visible luminous borders,
+backdrop blur, controlled specular highlights, iridescent edge effects,
+and soft ambient shadows. - Use pseudo-elements for shine/highlights;
+use locally generated CSS gradients/noise only, not remote textures. -
+Use deep layered radial gradients in backgrounds. - Provide graceful
+fallback where backdrop-filter is unsupported. - Do not blur every
+element or overload the GPU. - Ensure all text, forms, and navigation
+remain readable. - Use consistent radius, spacing, shadow, blur,
+typography, and z-index scales.
+
+Typography: modern legible sans-serif/system stack or an
+already-installed local font. Do not add font dependencies. Use fluid
+type with clamp() where useful, semantic heading order, readable line
+heights, and controlled content widths.
+
+Create an original wordmark using typography and a simple
+roofline/wave/horizon mark in CSS or inline SVG. Do not copy another
+logo.
+
+3. Goals, CTA hierarchy, and tone
+
+Goals: 1. Explain services the company actually confirms it provides. 2.
+Make estimate requests easy. 3. Provide a helpful urgent leak/storm
+entry point without promising emergency dispatch. 4. Explain the
+customer/project process. 5. Show real work only after approved project
+data/images are supplied. 6. Provide roofing education. 7. Build trust
+with verified facts and clear process, not fake badges or metrics. 8.
+Make phone/WhatsApp contact easy to configure. 9. Deliver excellent
+mobile, tablet, laptop, and wide-screen experience.
+
+CTA hierarchy: - Primary: Request an Estimate. - Secondary: Explore
+Roofing Services. - Urgent: Roof Leak or Storm Damage? Contact Us. -
+Phone/WhatsApp only when configured.
+
+No false urgency, fake countdowns, fake scarcity, unsupported same-day
+or 24-hour promises, or invented “free” offers.
+
+Voice: US English; clear, calm, helpful, professional,
+homeowner-friendly, confident without hype. Explain jargon. Use original
+copy. Avoid unsupported “best”, “number one”, “licensed and insured”,
+“lifetime warranty”, “done in a day”, “storm-proof”, “leak-proof”,
+“maintenance-free”, savings, fixed prices, or insurance guarantees.
+
+4. Complete route architecture
+
+Build a complete multi-page site. Use React Router only if already
+installed; otherwise use a robust compatible approach without installing
+packages.
+
+Required routes: - / — Home - /about — Company story, values, approach,
+verified facts only - /roofing-services — Services overview -
+/roof-replacement — Detail template; publish only if confirmed -
+/roof-repair — Detail template; publish only if confirmed -
+/roof-inspection — Detail template; publish only if confirmed -
+/storm-damage — Helpful storm/leak information, no insurance outcome
+promise - /roof-types — Educational guide; clarify material availability
+is unconfirmed - /residential-roofing — Publish only if confirmed -
+/commercial-roofing — Publish only if confirmed - /gutters — Optional
+extra service; publish only if confirmed - /projects — Real project
+gallery, honest empty state until real records exist - /projects/:slug —
+Project detail template, no fake projects - /our-process — Proposed
+process, owner must confirm actual operations - /service-areas — Only
+verified areas - /service-areas/:slug — Real location detail pages
+only - /roofing-resources — Searchable/filterable resource index -
+/roofing-resources/:slug — Article template - /faqs — Accessible
+accordion - /contact — Verified contact channels only -
+/request-estimate — Client-side estimate form - /privacy — Draft
+template requiring owner/legal review - /terms — Draft template
+requiring owner/legal review - /accessibility — Statement template; no
+false certification - * — Custom 404
+
+Optional future modules, unpublished until owner approves: /financing,
+/warranty, /special-offers, /roof-visualizer, /insurance-claims,
+/careers, /commercial-projects.
+
+Desktop navigation: Home; Roofing Services mega-menu; Projects; Our
+Process; Service Areas; Resources; About; Contact; Request Estimate CTA.
+Keep the top-level nav compact. Mobile navigation: accessible menu
+button, aria-expanded/controls, drawer, Escape close, close after route
+selection, body-scroll restoration, keyboard focus management, no
+hover-only actions, clear estimate CTA.
+
+5. Homepage — required order and details
+
+1.  Optional slim utility/announcement strip; no fake promotion or
+    hours.
+2.  Glass header with original logo, responsive navigation, estimate
+    CTA, and conditional contact links.
+3.  Cinematic hero with owner-image placeholder, deep-ocean backdrop,
+    seven-colour glass accents, original H1 such as “A stronger roof. A
+    more confident home.”, factual supporting copy, Estimate CTA,
+    Services CTA, optional urgent concern link. Motion is subtle and
+    reduced-motion aware.
+4.  Trust/value strip using principles (clear communication, thoughtful
+    planning, material explanations, property respect), not invented
+    metrics.
+5.  Service overview cards; only confirmed services are public.
+6.  Why Oceanic Roofing / approach section; no invented credentials or
+    response times.
+7.  Featured projects; real approved projects only; honest empty state
+    until provided.
+8.  How it works: proposed 4–5 steps (inquiry, discussion/inspection,
+    estimate, planning, work/final review), subject to owner
+    confirmation.
+9.  Roofing materials education: asphalt shingles, metal, tile, slate,
+    flat/low-slope as educational categories only; do not imply company
+    installs them all.
+10. Storm/leak help panel; encourage safety, do not advise climbing
+    damaged roofs, no emergency response promises.
+11. Service-area preview; only verified locations, otherwise no fake
+    map.
+12. Customer feedback; real authorized testimonials only; otherwise
+    omit.
+13. FAQ preview, with cautious answers.
+14. Final glass CTA: “Let’s talk about your roof.”
+15. Footer with brand, five icon shortcuts, navigation columns,
+    conditional contact details, legal links, dynamic copyright year,
+    and only verified social links.
+
+6. Five footer navigation icons — mandatory
+
+Create exactly five prominent icon-led footer navigation shortcuts: 1.
+Home — house icon — / 2. Services — layers/roof/building icon —
+/roofing-services 3. Projects — images/gallery icon — /projects 4.
+Estimate — clipboard-check/file-pen icon — /request-estimate 5. Contact
+— message-circle/contact icon — /contact
+
+Use one consistent icon family. Prefer Lucide; inline SVG/local
+components if library not already installed. Icons must be SVG, not
+emoji. Each has a visible text label, real link, accessible name,
+visible keyboard focus, and subtle rainbow-glass hover/focus state.
+Mobile targets at least 44x44 CSS px, no overflow, and safe-area aware.
+These are not social icons. A mobile quick-nav may reuse these five
+destinations but must not obscure content.
+
+7. Contact and WhatsApp implementation
+
+Create central config such as src/config/site.ts: - name: “Oceanic
+Roofing” - market: “United States” - contact.phoneDisplay: “” -
+contact.phoneE164: “” - contact.whatsappE164Digits: “” - contact.email:
+“” - contact.streetAddress: “” - contact.city: “” - contact.state: “” -
+contact.postalCode: “” - contact.country: “United States” -
+serviceAreas: [] - socialLinks: []
+
+All blank fields remain blank until owner supplies facts. Never put a
+number from another project here. WhatsApp link builder returns null if
+number empty; if configured, build https://wa.me/, optionally with
+URL-encoded prefilled message. Never claim the message was sent. Phone
+tel: link only if verified. Email mailto: only if verified. Hide
+address/map if blank.
+
+Place WhatsApp in header/contact/footer and optional floating button
+only when configured. It must have accessible label, not obscure
+content/forms/footer, respect mobile safe area, and respect reduced
+motion. No broken wa.me links.
+
+8. Service architecture
+
+Proposed service categories (all require owner confirmation): roof
+replacement, roof repair, roof inspection, storm damage
+assessment/repair, residential roofing, commercial roofing, asphalt
+shingles, metal roofing, tile roofing, flat/low-slope roofing, roof
+ventilation, flashing/leak diagnosis, roof maintenance, gutters.
+
+Do not publish all automatically. Owner confirms actual
+services/materials. Reusable service detail template includes: -
+Breadcrumb - Service-specific image placeholder - H1 and factual
+introduction - Problem/need overview - What assessment/consultation may
+cover - Material/options section only if verified - Project process -
+Related FAQs - Related services - Estimate CTA - Conditional
+phone/WhatsApp - Unique SEO metadata - Structured data only for verified
+facts
+
+No universal lifespan, energy savings, storm-resistance, or maintenance
+guarantees. Technical claims require authoritative verification.
+
+9. Projects/gallery
+
+Build responsive grid/masonry with optional filters only when real
+metadata exists. Project detail supports approved images, summary,
+scope, materials, completion details, and approved city/state only.
+Accessible lightbox if feasible; Escape closes, keyboard navigation,
+focus restored, body scroll restored. Real images need useful alt text.
+No fake before/after photos, projects, customers, or claims. Empty state
+should invite an estimate.
+
+10. Service areas
+
+No service locations supplied. Build central configurable data array. No
+guessed cities, counties, ZIP codes, states, map pins, or “serving all
+of [state]” claims. Hide location listings when array empty and show a
+neutral prompt to contact the company to confirm coverage. Do not infer
+company service area from user’s location. Avoid thin duplicate SEO
+pages. Every location page must contain unique, verified information.
+
+11. Estimate/contact form
+
+Create accessible client-side form with configurable fields: - Full
+name - Phone - Email - Property ZIP - City/state - Confirmed service -
+Project type (Residential / Commercial / Not sure) - Description -
+Preferred contact channel (only configured channels) - Optional
+preferred time (not a booking confirmation) - Optional local file
+selection only if starter safely supports it; no upload claim - Consent
+only where applicable and owner-approved
+
+Use client-side validation, persistent labels, correct
+autocomplete/input types, aria-invalid/aria-describedby, clear inline
+errors, privacy link, and honest result state. No backend/email
+supplied: do not fake delivery or show “sent”. Explain form is a
+frontend preview until a real destination is configured, or provide a
+local copy-summary action. No personal data in
+localStorage/sessionStorage, no analytics transmission, no SMS marketing
+consent boilerplate. Only implement owner-approved handoff when real
+details are supplied.
+
+12. FAQ and resources
+
+Accessible FAQ accordion with buttons, aria-expanded/controls, keyboard
+support, reduced-motion behavior. Topics: repair vs replacement, active
+leak, inspection, estimate preparation, materials, project duration,
+being home during work, insurance coverage, permits/inspections,
+warranties. Answers must be cautious; policies/codes vary; no
+legal/insurance/engineering advice.
+
+Resource categories: roof maintenance, storm readiness, materials,
+repair vs replacement, homeowner planning, ventilation/moisture,
+insurance/documentation basics. Build search, category chips, article
+cards/detail, related articles, share/native share and copy-link
+fallback, empty states. Reading time only calculated from real content.
+No fake author credentials or publication dates. Cite authoritative
+sources for technical/legal claims.
+
+13. CSS, scripts, motion, and interaction
+
+Build an original local CSS system inspired by the Revio template’s
+documented design quality: - CSS custom properties for all seven rainbow
+colours - semantic tokens for background, surface, text, muted, border,
+focus, accent, status - .glass-subtle, .glass, .glass-elevated,
+.glass-modal - rainbow edge/spectrum border utility - iridescent
+background utility - focus-visible utility - responsive
+container/spacing/type system - consistent radius/shadow/blur/z-index
+scales - fallback when backdrop-filter unsupported - reduced-motion
+overrides - readable high-contrast fallback
+
+Motion: subtle hero gradient drift, reveal-on-scroll, restrained card
+lift on pointer devices, mega-menu/mobile drawer transitions, accordion,
+carousel if used, button feedback. Use IntersectionObserver only with
+graceful fallback. Avoid scroll hijacking, excessive parallax, constant
+movement, layout animation, and essential content hidden behind
+animation. Respect prefers-reduced-motion globally.
+
+All controls must work. No dead CTA, fake toggle, href=“#”, fake button,
+or invalid link. Menus, filters, forms, accordions, modals, carousels
+must function. Escape closes expected overlays; restore focus after
+dialogs; keyboard/touch operation required.
+
+14. SVG icon system and sources
+
+PRIMARY: Lucide — https://lucide.dev/icons/ Use lucide-react only if
+already installed. If not installed, do not install it; build original
+local inline SVG components.
+
+Alternative SVG/icon discovery sources: 1. Iconify —
+https://iconify.design/ 2. Tabler — https://tabler.io/icons 3. Heroicons
+— https://heroicons.com/ 4. SVG Repo — https://www.svgrepo.com/ 5.
+Phosphor — https://phosphoricons.com/ 6. Bootstrap Icons —
+https://icons.getbootstrap.com/ 7. Google Material Symbols —
+https://fonts.google.com/icons/
+
+Check license/attribution before adding any SVG. Prefer Lucide as the
+single consistent family. Do not hotlink icons, download entire
+libraries, or use unclear-license assets. Record source/license for
+manually added SVG. Functional icon-only controls require accessible
+labels; decorative icons aria-hidden. Suggested semantics: house,
+roof/building, layers, hammer/wrench, clipboard-check, cloud-lightning,
+images, route, map-pin, book-open, circle-help, file-pen,
+message-circle, phone, mail, menu, x, external-link, arrow-right.
+
+15. Responsive design
+
+Test 320, 360, 375, 390, 430, 768, 1024, 1280, 1440, 1600, and 1920 px.
+No horizontal overflow. Header/mobile drawer must fit; hero heading/CTAs
+must not clip; five footer icons remain readable and tappable; forms
+fit; grids collapse naturally; gallery adapts; image aspect ratios
+prevent layout shift; floating controls respect safe areas; avoid fixed
+heights that clip; verify at 200% zoom.
+
+16. Accessibility
+
+Aim for WCAG 2.2 AA practices: - semantic header/nav/main/footer - skip
+link - one H1 per page and logical headings - keyboard navigation and
+visible focus - adequate text/control contrast; rainbow must not reduce
+contrast - persistent form labels and accessible errors - meaningful
+links - correct alt text; decorative images empty alt - dialog focus
+management and Escape - no colour-only meaning - reduced-motion
+support - practical 44x44 touch targets - accessible
+accordion/carousel - no auto-playing audio/video or flashing effects
+
+17. SEO
+
+Unique title and meta description per route; canonical URL only after
+final domain supplied; Open Graph/social metadata; semantic headings;
+alt text; internal links; breadcrumbs; robots.txt; sitemap only if
+starter/build supports it without dependencies; clean URLs.
+
+Use JSON-LD only when accurate:
+RoofingContractor/HomeAndConstructionBusiness only with verified
+business details; Service only for confirmed services; BreadcrumbList;
+Article; FAQPage only where eligible. Never invent aggregateRating,
+reviews, priceRange, hours, phone, address, license, or serviceArea. No
+fake social profiles or Google Business Profile.
+
+18. Privacy, security, legal
+
+No backend/database. No tracking scripts by default. No unnecessary
+personal-data storage. No hardcoded secrets/API keys. No external script
+injection. Do not copy legal text. Privacy/terms are draft templates
+requiring owner/legal review. Do not claim compliance certification. No
+cookie banner unless cookies/tracking actually require it. If analytics
+are later requested, assess applicable privacy/consent needs. No SMS
+program unless explicitly implemented and reviewed. Safe external link
+attributes. No fake admin/CMS.
+
+19. Suggested source organization
+
+Adapt to starter conventions; do not force this structure if an existing
+structure is better: src/ app/ (App, routes) assets/images/placeholders/
+components/layout/ (header, desktop/mobile nav, footer, five footer
+shortcuts, breadcrumbs) components/ui/ (glass panel, button, section
+heading, icon, accordion, carousel, filters, modal, form field)
+components/sections/ (hero, services, trust, projects, process,
+materials, storm help, CTA) config/ (site, navigation, services,
+serviceAreas, projects, resources, faqs) pages/ (home, about, services,
+service detail, projects, project detail, process, areas, resources,
+article, FAQ, contact, estimate, legal, 404) styles/ (tokens, global,
+glass, components, responsive) utils/ (contactLinks, formValidation,
+seo)
+
+Keep components typed, reusable, maintainable. Avoid one giant
+component. Preserve starter conventions.
+
+20. Performance and engineering
+
+No dependency installs/upgrades. Avoid unnecessary libraries. Lazy-load
+below-fold images; use responsive sizing and aspect-ratio reservation;
+avoid base64-heavy assets and excessive blur; animate transform/opacity;
+clean up listeners/observers; use stable keys; avoid unnecessary
+rerenders; no console errors/warnings; verify direct route refresh under
+current setup; no backend assumptions; no dead links/buttons or
+unfinished public placeholder text.
+
+21. Owner inputs required before public launch
+
+Identity: final logo, tagline, legal entity/DBA, approved description.
+Contact: phone, WhatsApp (confirm whether same as phone), email, public
+address, contact hours, preferred estimate workflow. Location:
+state/region, cities/counties/ZIPs served, coverage limitations.
+Services: confirmed service list, materials/systems installed,
+inspection/repair availability, storm response, gutters/other exterior
+services. Credentials: exact license/registration jurisdictions,
+insurance facts, manufacturer credentials, safety credentials, written
+warranty, financing. Proof: real project images/details, approved
+locations, authorized testimonials, verifiable awards/memberships.
+Operations: estimate process, scheduling expectations, cleanup/final
+review, payment methods, financing/warranty policies. Legal:
+privacy/terms review, accessibility contact, contact/marketing consent
+language if applicable.
+
+Do not block development waiting for every fact. Use configuration and
+honest empty states. Never publish unconfirmed facts.
+
+22. Definition of done
+
+[ ] Existing Vite/React/TS starter remains functional. [ ] No package
+install command run; node_modules unchanged. [ ] All required routes
+render and direct refresh works. [ ] Desktop and mobile navigation work.
+[ ] Exactly five footer icon shortcuts work. [ ] WhatsApp exists as
+configurable feature and is hidden safely until number supplied. [ ]
+Phone/email conditional links work. [ ] Estimate form validates and
+never fakes submission. [ ] All seven rainbow colours represented in
+premium glass system. [ ] Fallbacks and reduced motion work. [ ]
+Responsive checks pass from 320 to 1920 px. [ ] No horizontal overflow.
+[ ] Image placeholders and manifest complete. [ ] No
+competitor/stock/generated/hotlinked images. [ ] No fake reviews,
+projects, metrics, credentials, warranties, or offers. [ ] Services and
+service areas confirmed or unpublished. [ ] SEO and accessibility checks
+complete. [ ] No console errors or dead controls. [ ] Legal templates
+marked for review. [ ] Owner-input list and handover complete.
+
+FINAL INSTRUCTION: Build Oceanic Roofing as an original, premium,
+multi-page US roofing website. Use Mr. Roof for architecture patterns
+and Lovable Revio as the primary glass/CSS/interaction inspiration. Use
+all seven traditional rainbow colours as coordinated glass accents.
+Include configurable WhatsApp and exactly five icon-led footer
+navigation shortcuts. Preserve the supplied starter and dependency
+restrictions. Do not invent business facts. Do not code outside C:. Keep
+all project documents in C:.

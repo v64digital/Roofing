@@ -1,0 +1,141 @@
+
+
+:root {
+  
+  --ocean-midnight: #071426;
+  --deep-navy: #0a1d36;
+  --deep-blue: #12345a;
+  --blue: #2563eb;
+  --light-blue: #8ccbff;
+  --ice-white: #f5faff;
+  --muted-text: #b9c8da;
+  --text-primary: #e8f1fb;
+  --text-secondary: #a8bdd4;
+
+  
+  --rainbow-red: #ff4d6d;
+  --rainbow-orange: #ff9638;
+  --rainbow-yellow: #ffd65a;
+  --rainbow-green: #42d69a;
+  --rainbow-blue: #3b9eff;
+  --rainbow-indigo: #5b5ce2;
+  --rainbow-violet: #a66bff;
+
+  
+  --spectrum: linear-gradient(
+    90deg,
+    var(--rainbow-red),
+    var(--rainbow-orange),
+    var(--rainbow-yellow),
+    var(--rainbow-green),
+    var(--rainbow-blue),
+    var(--rainbow-indigo),
+    var(--rainbow-violet)
+  );
+
+  --spectrum-soft: linear-gradient(
+    135deg,
+    rgba(255, 77, 109, 0.35),
+    rgba(255, 150, 56, 0.3),
+    rgba(255, 214, 90, 0.25),
+    rgba(66, 214, 154, 0.3),
+    rgba(59, 158, 255, 0.35),
+    rgba(91, 92, 226, 0.35),
+    rgba(166, 107, 255, 0.35)
+  );
+
+  
+  --glass-subtle: rgba(255, 255, 255, 0.04);
+  --glass: rgba(255, 255, 255, 0.08);
+  --glass-elevated: rgba(255, 255, 255, 0.12);
+  --glass-modal: rgba(10, 29, 54, 0.85);
+  --glass-border: rgba(255, 255, 255, 0.14);
+  --glass-border-strong: rgba(255, 255, 255, 0.22);
+  --glass-highlight: rgba(255, 255, 255, 0.18);
+
+  
+  --bg: var(--ocean-midnight);
+  --bg-elevated: var(--deep-navy);
+  --surface: var(--deep-blue);
+  --border: var(--glass-border);
+  --focus-ring: var(--light-blue);
+  --accent: var(--light-blue);
+  --accent-soft: rgba(140, 203, 255, 0.15);
+  --danger: var(--rainbow-red);
+  --success: var(--rainbow-green);
+  --warning: var(--rainbow-orange);
+
+  
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-display: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --text-xs: clamp(0.75rem, 0.7rem + 0.2vw, 0.8125rem);
+  --text-sm: clamp(0.875rem, 0.82rem + 0.25vw, 0.9375rem);
+  --text-base: clamp(1rem, 0.95rem + 0.3vw, 1.0625rem);
+  --text-lg: clamp(1.125rem, 1.05rem + 0.4vw, 1.25rem);
+  --text-xl: clamp(1.25rem, 1.15rem + 0.5vw, 1.5rem);
+  --text-2xl: clamp(1.5rem, 1.3rem + 0.9vw, 2rem);
+  --text-3xl: clamp(1.875rem, 1.5rem + 1.5vw, 2.75rem);
+  --text-4xl: clamp(2.25rem, 1.8rem + 2vw, 3.5rem);
+
+  
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  
+  --radius-sm: 0.375rem;
+  --radius: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.25rem;
+  --radius-2xl: 1.5rem;
+  --radius-full: 9999px;
+
+  
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow: 0 4px 16px rgba(0, 0, 0, 0.35), 0 1px 3px rgba(0, 0, 0, 0.2);
+  --shadow-lg: 0 12px 40px rgba(0, 0, 0, 0.45), 0 4px 12px rgba(0, 0, 0, 0.25);
+  --shadow-glow: 0 0 40px rgba(140, 203, 255, 0.12);
+
+  
+  --blur-sm: 8px;
+  --blur: 16px;
+  --blur-lg: 24px;
+
+  
+  --z-header: 100;
+  --z-drawer: 200;
+  --z-modal: 300;
+  --z-toast: 400;
+  --z-skip: 500;
+
+  
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.45, 0, 0.55, 1);
+  --duration-fast: 150ms;
+  --duration: 250ms;
+  --duration-slow: 400ms;
+
+  
+  --container: 72rem;
+  --container-wide: 80rem;
+  --header-h: 4.25rem;
+}
+
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  :root {
+    --glass-subtle: rgba(10, 29, 54, 0.92);
+    --glass: rgba(10, 29, 54, 0.94);
+    --glass-elevated: rgba(18, 52, 90, 0.96);
+    --glass-modal: rgba(7, 20, 38, 0.98);
+  }
+}
