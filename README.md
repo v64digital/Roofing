@@ -1,4 +1,4 @@
-# Roofing
+﻿# Roofing
 
 <p align="center">
   <img src="public/images/roofing-logo.png" alt="Roofing logo" width="180" />
@@ -18,7 +18,7 @@
 **GitHub:** [https://github.com/V64digital](https://github.com/V64digital)  
 **Built by:** V64 Digital
 
-**Source brand in repository:** Oceanic Roofing. **Live service network name:** Roofing. The tagline is “A stronger roof. A more confident home.”
+**Source brand in repository:** Oceanic Roofing. **Live service network name:** Roofing. The tagline is â€œA stronger roof. A more confident home.â€
 
 ## What this site does
 
@@ -33,7 +33,7 @@
 
 ## Technology
 
-React 19 · TypeScript 6 · Vite 8 · ESLint 10 · TypeScript ESLint · inline SVG · static hosting
+React 19 Â· TypeScript 6 Â· Vite 8 Â· ESLint 10 Â· TypeScript ESLint Â· inline SVG Â· static hosting
 
 ## Brand and assets
 
@@ -60,7 +60,7 @@ React 19 · TypeScript 6 · Vite 8 · ESLint 10 · TypeScript ESLint · inline S
 
 ## Social media
 
-- TikTok: [https://www.tiktok.com/@V64digital](https://www.tiktok.com/@V64digital)
+- TikTok: [https://www.tiktok.com/@v64digital0](https://www.tiktok.com/@v64digital0)
 - Facebook: [https://www.facebook.com/V64digital](https://www.facebook.com/V64digital)
 - YouTube: [https://www.youtube.com/@V64digital](https://www.youtube.com/@V64digital)
 - GitHub: [https://github.com/V64digital](https://github.com/V64digital)
@@ -90,3 +90,4 @@ You run npm yourself. Install dependencies locally.
 ## Deploy
 
 Build with `npm run build`. Upload `dist/`. Static hosts need a catch-all rewrite to `/index.html`. Review legal pages before publication.
+

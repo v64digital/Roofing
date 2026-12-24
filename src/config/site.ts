@@ -1,4 +1,4 @@
-
+﻿
 
 export const siteConfig = {
   name: 'Oceanic Roofing',
@@ -24,17 +24,17 @@ export const siteConfig = {
 
   
   socialLinks: [
-    { label: 'TikTok', href: 'https://www.tiktok.com/@V64digital' },
+    { label: 'TikTok', href: 'https://www.tiktok.com/@v64digital0' },
     { label: 'Facebook', href: 'https://www.facebook.com/V64digital' },
     { label: 'YouTube', href: 'https://www.youtube.com/@V64digital' },
-    { label: 'Instagram', href: 'https://www.tiktok.com/@V64digital' },
-    { label: 'LinkedIn', href: 'https://www.tiktok.com/@V64digital' },
-    { label: 'X', href: 'https://www.tiktok.com/@V64digital' },
-    { label: 'Pinterest', href: 'https://www.tiktok.com/@V64digital' },
-    { label: 'Threads', href: 'https://www.tiktok.com/@V64digital' },
-    { label: 'Telegram', href: 'https://www.tiktok.com/@V64digital' },
-    { label: 'Reddit', href: 'https://www.tiktok.com/@V64digital' },
-    { label: 'Snapchat', href: 'https://www.tiktok.com/@V64digital' },
+    { label: 'Instagram', href: 'https://www.tiktok.com/@v64digital0' },
+    { label: 'LinkedIn', href: 'https://www.tiktok.com/@v64digital0' },
+    { label: 'X', href: 'https://www.tiktok.com/@v64digital0' },
+    { label: 'Pinterest', href: 'https://www.tiktok.com/@v64digital0' },
+    { label: 'Threads', href: 'https://www.tiktok.com/@v64digital0' },
+    { label: 'Telegram', href: 'https://www.tiktok.com/@v64digital0' },
+    { label: 'Reddit', href: 'https://www.tiktok.com/@v64digital0' },
+    { label: 'Snapchat', href: 'https://www.tiktok.com/@v64digital0' },
   ] as { label: string; href: string }[],
 
   developer: {
@@ -117,3 +117,4 @@ export function hasPublicContact(): boolean {
       siteConfig.contact.email
   )
 }
+
